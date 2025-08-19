@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Pie | Delicious Bakery</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #fffaf5;
+color: #3b2a1a;
+line-height:1.6;
+}
+a { text-decoration: none; color: inherit; }
+
+/* NAVIGATION */
+nav {
+background: #d4a373;
+padding: 1rem 6%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top:0;
+z-index:100;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+nav .logo { font-size:1.8rem; font-weight:bold; color:#fff; letter-spacing:1px; }
+nav ul { list-style:none; display:flex; gap:1.2rem; }
+nav ul li { padding: 0.5rem; }
+nav ul li:hover { background: #f3d7b0; border-radius:5px; transition:0.3s; }
+
+/* HERO */
+header.hero {
+background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1920&q=80')
+no-repeat center/cover;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:#fff;
+padding: 0 5%;
+}
+header.hero h1 {
+font-size:3.8rem;
+margin-bottom:1rem;
+text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+header.hero p { font-size:1.3rem; margin-bottom:1.5rem; }
+.btn {
+background: #d4a373;
+color:#fff;
+padding:0.9rem 1.8rem;
+border:none;
+border-radius:30px;
+font-size:1.1rem;
+cursor:pointer;
+transition: 0.3s;
+}
+.btn:hover { background: #b5835a; transform:scale(1.05); }
+
+/* SECTIONS */
+section { padding:4rem 6%; text-align:center; }
+section h2 { font-size:2.4rem; margin-bottom:1rem; color:#d4a373; }
+
+/* MENU */
+.menu {
+background: url('https://images.unsplash.com/photo-1505253758473-96b7015fcd40?auto=format&fit=crop&w=1920&q=80') no-repeat center/cover;
+background-attachment: fixed;
+color:#fff;
+padding:5rem 6%;
+}
+.menu h2 { color:#fff; text-shadow: 1px 1px 5px rgba(0,0,0,0.6); }
+.grid {
+display:grid;
+grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+gap:2rem;
+margin-top:2rem;
+}
+.card {
+background:rgba(255,255,255,0.9);
+border-radius:8px;
+padding:1rem;
+color:#3b2a1a;
+transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+.card img { width:100%; border-radius:5px; height:200px; object-fit:cover; }
+.card h3 { margin:1rem 0 0.5rem; color:#3b2a1a; }
+.price { color:#d4a373; font-weight:bold; }
+
+/* CONTACT */
+#contact {
+background:#fff0e1;
+border-top:2px solid #d4a373;
+}
+
+/* FOOTER */
+footer {
+background:#d4a373;
+color:#fff;
+padding:2rem 5%;
+text-align:center;
+margin-top:2rem;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+<div class="logo">Happy Pie</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+<div>
+<h1>Welcome to Happy Pie</h1>
+<p>Serving happiness with every slice 🥧🍰</p>
+<button class="btn" onclick="location.href='#menu'">Explore Menu</button>
+</div>
+</header>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+<h2>Our Delicious Menu</h2>
+<div class="grid">
+<div class="card">
+<img src="https://www.southernliving.com/thmb/bbDY1d_ySIrCFcq8WNBkR-3x6pU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/2589601_Mailb_Mailbox_Apple_Pie_003-da802ff7a8984b2fa9aa0535997ab246.jpg" alt="Apple Pie">
+<h3>Classic Apple Pie</h3>
+<p>Sweet, spiced apples wrapped in a buttery crust.</p>
+<p class="price">$10</p>
+</div>
+<div class="card">
+<img src="https://www.inspiredtaste.net/wp-content/uploads/2022/07/Easy-Homemade-Blueberry-Pie-1-1200.jpg" alt="Blueberry Pie">
+<h3>Blueberry Pie</h3>
+<p>Juicy blueberries with a golden flaky crust.</p>
+<p class="price">$12</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Chocolate Cake">
+<h3>Chocolate Fudge Cake</h3>
+<p>Rich chocolate layers with creamy frosting.</p>
+<p class="price">$15</p>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: hello@happypie.com | Phone: +92 123 456789</p>
+<p>Follow us on Instagram: <a href="https://www.instagram.com/happ.ypie2" target="_blank">@happ.ypie2</a></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>&copy; 2025 Happy Pie | Freshly Baked Happiness Daily</p>
+</footer>
+
+</body>
+</html>
